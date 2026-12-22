@@ -42,3 +42,4 @@ GOV-1403 boundary example: production enforcement has no authorized run.
 Record **NOT_RUN / BLOCKED** for that scope. The fixture results support a
 separate pilot decision by the consumer owner. They establish neither
 production enforcement nor completion of the linked ledger and retry stories.
+Use the [pilot record](pilot-record.md) for a separately authorized comparison.
