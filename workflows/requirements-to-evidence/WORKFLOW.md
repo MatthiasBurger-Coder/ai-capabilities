@@ -251,3 +251,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | Source | Decision or evidence |
 | --- | --- |
 | [#32](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/32) | [Requirements coverage and open decisions](references/coverage.md) |
+| [#33](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/33) | [Requirement identity across revisions](references/identity.md) |
