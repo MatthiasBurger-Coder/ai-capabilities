@@ -13,3 +13,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | Source | Decision or evidence |
 | --- | --- |
 | [#50](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/50) | [Repository controls and differences](references/repository-profiles.md) |
+| [#51](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/51) | [Branch selection and bootstrap](references/branch-plan.md) |
