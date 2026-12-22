@@ -304,7 +304,7 @@ round only when evidence or a concrete revision could resolve an objection.
 Consensus is tied to the same candidate version. Silence, missing reviews and
 simulated key-user perspectives do not establish human approval or user validation.
 
-## Adopt the templates
+## Git delivery\n\nUse [Git delivery and recovery](workflows/git-delivery/WORKFLOW.md) to adapt branch, review and release decisions to the consumer.\n\n## Adopt the templates
 
 Use the [capability ownership map](workflows/ai-assisted-software-lifecycle/references/capability-ownership.md)
 to select shared definitions and identify which decisions stay with the project.

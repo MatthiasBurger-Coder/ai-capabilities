@@ -1,0 +1,15 @@
+# Git delivery and recovery
+
+Use for the [lifecycle](../ai-assisted-software-lifecycle/WORKFLOW.md) delivery boundary selected by [agile planning](../agile-work-management/WORKFLOW.md). These are adoption rules. They do not install commands or change current repository settings.
+
+Apply the [shared transition model](../ai-assisted-software-lifecycle/references/transition-model.md) to each task, PR, release, closure and cleanup separately. Keep the durable checkpoint in the [work record](../ai-assisted-software-lifecycle/templates/work-record-template.md) outside disposable worktrees. Record the repository and task IDs, owner, event source, observed source state, expected and actual refs, guard evidence, authorization, effect, result, destination, next owner and recovery action. Before any retry reconcile remote and local state. Unknown effects require inspection before another write.
+
+The developer owns the task branch, the integration owner resolves competing changes, reviewers judge the candidate and the release owner controls publication. Only an authorized issue owner changes disposition. Retain local restrictions and separate grants for each effect.
+
+## Decision references
+
+Use the applicable entries for the scoped transition. Worked examples are design evidence unless an execution record is identified.
+
+| Source | Decision or evidence |
+| --- | --- |
+| [#50](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/50) | [Repository controls and differences](references/repository-profiles.md) |
