@@ -17,3 +17,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#56](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/56) | [Permission and retention preflight](references/permissions.md) |
 | [#52](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/52) | [Isolated checkout and partial recovery](references/worktree.md) |
 | [#54](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/54) | [Exclusive reservations and integration order](references/reservations.md) |
+| [#53](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/53) | [Binding a task to its checkout](references/task-binding.md) |
