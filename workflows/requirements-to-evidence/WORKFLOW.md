@@ -264,3 +264,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#41](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/41) | [Reassessment after a requirement change](references/impact.md) |
 | [#42](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/42) | [Claim qualification and acceptance](references/qualification.md) |
 | [#46](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/46) | [Progressive issue detail and resumption](references/enrichment.md) |
+| [#43](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/43) | [Internal coverage and revision audit](references/internal-trace.md) |
