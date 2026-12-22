@@ -332,3 +332,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#25](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/25) | [Risk inputs and verification coverage](references/verification-scope.md) |
 | [#27](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/27) | [Retry checkpoints and stop conditions](references/retry.md) |
 | [#28](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/28) | [Optional exchange of verified lessons](references/learning.md) |
+| [#30](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/30) | [Consumer outcomes and unresolved evidence](references/consumer-outcomes.md) |
