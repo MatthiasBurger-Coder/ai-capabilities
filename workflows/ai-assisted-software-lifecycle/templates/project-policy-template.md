@@ -26,6 +26,7 @@ the following fields or link the corresponding consumer record.
 - Prior and proposed pins, dependencies, recovery owner and rollback checks:
 - Fixture, authorizer, consent reference or pending request, operation limits:
 - Transition record, execution evidence, qualification, limitations and next owner:
+- [Control record](control-record.md) for each applicable enforcement boundary:
 
 ## Vision and actual project profile
 
