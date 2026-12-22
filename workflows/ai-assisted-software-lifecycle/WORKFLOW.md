@@ -327,3 +327,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#26](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/26) | [Evidence equivalence and selective reruns](references/reuse.md) |
 | [#29](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/29) | [Comparable outcome measurements](references/efficiency.md) |
 | [#21](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/21) | [Defect risk and response](references/defect-risk.md) |
+| [#22](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/22) | [Feature value and delivery burden](references/option-assessment.md) |
