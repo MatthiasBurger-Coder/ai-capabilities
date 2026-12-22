@@ -74,7 +74,7 @@ record the source and candidate/version. Model suggestions are proposals.
 | `authorization.granted` | An authorized source explicitly permits a scoped action | Re-evaluate that action's preconditions; do not bypass failed checks |
 | `candidate.verified` | Required evidence qualifies the exact candidate | Prepare handoff/release review within the requested scope |
 | `release.observed` | An authorized rollout has actually occurred | Verify deployed behavior and agreed operational signals |
-| `incident.detected` | Observed behavior breaches an agreed operational condition | Follow the project's authorized incident procedure; feed findings back |
+| `incident.detected` | Observed behavior breaches an agreed operational condition | Follow local incident policy and the [read-only diagnosis](references/diagnosis.md) when selected |
 | `feedback.received` | Actual feedback changes a rule, assumption or success condition | Reopen affected scope and preserve prior evidence boundaries |
 | `dependency.changed` | A relevant dependency, platform or support condition changes | Assess compatibility, security, maintenance and documentation impact |
 | `policy.changed` | A governing legal, contractual, security or usage rule changes | Reassess affected requirements, controls and decision rights |
