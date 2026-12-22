@@ -14,3 +14,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | --- | --- |
 | [#50](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/50) | [Repository controls and differences](references/repository-profiles.md) |
 | [#51](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/51) | [Branch selection and bootstrap](references/branch-plan.md) |
+| [#56](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/56) | [Permission and retention preflight](references/permissions.md) |
