@@ -19,3 +19,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#54](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/54) | [Exclusive reservations and integration order](references/reservations.md) |
 | [#53](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/53) | [Binding a task to its checkout](references/task-binding.md) |
 | [#55](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/55) | [Commit evidence across merge strategies](references/commits.md) |
+| [#57](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/57) | [Publish or resume one reviewed pull request](references/publication.md) |
