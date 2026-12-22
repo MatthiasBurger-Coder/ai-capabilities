@@ -258,3 +258,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#36](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/36) | [Semantic comparison and canonical links](references/equivalence.md) |
 | [#39](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/39) | [Acceptance examples and decision oracles](references/example-mapping.md) |
 | [#37](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/37) | [Priority decisions from assessed scope](references/prioritization.md) |
+| [#38](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/38) | [Mapping requirements to delivery slices](references/slices.md) |
