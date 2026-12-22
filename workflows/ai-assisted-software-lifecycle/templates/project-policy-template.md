@@ -15,6 +15,18 @@ policy proportionate; it is not a requirement to invent controls or approvers.
 - Applicable operational, security/privacy and contractual constraints:
 - Policy owner and update source:
 
+## Shared capabilities in scope
+
+For each [ownership decision](../references/capability-ownership.md), record
+the following fields or link the corresponding consumer record.
+
+- Family, classification, canonical source/revision, owner and conflict authority:
+- Consumer revision, active entry point, local extensions and policy sources:
+- Required controls, evidence, enforcement owner and profile comparison result:
+- Prior and proposed pins, dependencies, recovery owner and rollback checks:
+- Fixture, authorizer, consent reference or pending request, operation limits:
+- Transition record, execution evidence, qualification, limitations and next owner:
+
 ## Vision and actual project profile
 
 - Vision source/revision, users, intended outcomes, scope and non-goals:

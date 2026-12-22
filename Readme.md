@@ -306,9 +306,10 @@ simulated key-user perspectives do not establish human approval or user validati
 
 ## Adopt the templates
 
-Copy `workflows/` into the target repository, preserving the relative links or
-adapting them to its conventions. Configure only the controls relevant to that
-project and task.
+Use the [capability ownership map](workflows/ai-assisted-software-lifecycle/references/capability-ownership.md)
+to select shared definitions and identify which decisions stay with the project.
+Copy the selected workflows and their dependencies from a fixed revision,
+preserving relative links or adapting them to the target's conventions.
 
 1. Adapt the [project lifecycle policy](workflows/ai-assisted-software-lifecycle/templates/project-policy-template.md)
    with trusted events, trigger conditions, decision rights, applicable checks

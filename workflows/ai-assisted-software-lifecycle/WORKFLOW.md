@@ -30,6 +30,10 @@ project triggers, owners, checks and action boundaries. Use
 record, scaled to the work. Preserve relative links between workflows
 when copying, or update them to the target's conventions.
 
+When adopting or changing a shared capability, follow the
+[ownership and adoption transitions](references/capability-ownership.md)
+before replacing a local entry point or applying a profile.
+
 An unresolved policy field is not permission. Continue independent authorized
 work and clarify only fields that affect the next material decision/action.
 Do not require a new policy document to perform an already authorized small fix.
