@@ -243,3 +243,11 @@ key-user acceptance remains separate where required. Release readiness,
 authorization, rollout and ongoing observation remain lifecycle decisions.
 The [walkthroughs](references/walkthroughs.md) illustrate the rules; they are
 not executed validation or claims about an adopting project's capabilities.
+
+## Decision references
+
+Use the applicable entries for the scoped transition. Worked examples are design evidence unless an execution record is identified.
+
+| Source | Decision or evidence |
+| --- | --- |
+| [#32](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/32) | [Requirements coverage and open decisions](references/coverage.md) |
