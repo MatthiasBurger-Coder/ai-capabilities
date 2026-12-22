@@ -33,6 +33,8 @@ when copying, or update them to the target's conventions.
 When adopting or changing a shared capability, follow the
 [ownership and adoption transitions](references/capability-ownership.md)
 before replacing a local entry point or applying a profile.
+Use a [versioned capability contract](templates/capability-contract.md)
+when selecting a shared definition or handing work between projects.
 
 An unresolved policy field is not permission. Continue independent authorized
 work and clarify only fields that affect the next material decision/action.
