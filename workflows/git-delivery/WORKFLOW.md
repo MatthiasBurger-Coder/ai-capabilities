@@ -24,3 +24,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#58](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/58) | [Merge verification and issue disposition](references/delivery-state.md) |
 | [#59](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/59) | [Release manifest and reconciliation](references/release.md) |
 | [#61](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/61) | [Safe cleanup and orphan reporting](references/cleanup.md) |
+| [#60](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/60) | [Hotfix and conflict recovery](references/hotfix.md) |
