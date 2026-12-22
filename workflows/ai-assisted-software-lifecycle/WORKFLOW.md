@@ -314,3 +314,11 @@ exact dependency and continue useful authorized work elsewhere.
 Markdown instructions guide execution. Automatic event handling and hard gates
 need separately configured runtime permissions, hooks, CI or release controls.
 The project policy names which controls are documented and which are enforced.
+
+## Decision references
+
+Use the applicable entries for the scoped transition. Worked examples are design evidence unless an execution record is identified.
+
+| Source | Decision or evidence |
+| --- | --- |
+| [#19](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/19) | [Lifecycle coverage and feedback](references/lifecycle-map.md) |
