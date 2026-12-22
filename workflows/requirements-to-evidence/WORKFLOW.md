@@ -255,3 +255,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#34](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/34) | [Elicitation at the decision boundary](references/elicitation.md) |
 | [#44](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/44) | [Issue fields and embedded records](references/issue-dictionary.md) |
 | [#35](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/35) | [Quality findings before readiness](references/quality.md) |
+| [#36](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/36) | [Semantic comparison and canonical links](references/equivalence.md) |
