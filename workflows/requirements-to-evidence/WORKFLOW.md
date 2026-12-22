@@ -262,3 +262,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#40](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/40) | [Bidirectional trace and evidence pointers](references/trace-links.md) |
 | [#45](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/45) | [English issue master and form examples](references/issue-master.md) |
 | [#41](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/41) | [Reassessment after a requirement change](references/impact.md) |
+| [#42](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/42) | [Claim qualification and acceptance](references/qualification.md) |
