@@ -80,7 +80,10 @@ These are static decisions for [#8](https://github.com/MatthiasBurger-Coder/ai-c
 | GOV-802 / AC-GOV-802 / TC-GOV-802 | A TSW profile allows live verification while omitting [explicit operator consent](https://github.com/MatthiasBurger-Coder/Tiny-Swarm-World/blob/a420710d9d7bc2342e50879e60b2a3ea201c6287/AGENTS.md). Reject the profile before activation. Return it to the profile author to restore the guard. Existing WSL delivery continues under its own controls. |
 | GOV-803 / AC-GOV-803 / TC-GOV-803 | No disposable target approval is recorded. Keep the fixture request below pending and live changes blocked. AC maintainers can draft the shared contract offline. |
 
-### Pending fixture request
+### Fixture request at the CAP-02 decision
+
+The following records the initial request. See the [subsequent grant and run](../templates/activation-record.md#tsw-fixture-record)
+for the isolated qualification scope.
 
 The TSW repository owner [MatthiasBurger-Coder](https://github.com/MatthiasBurger-Coder/Tiny-Swarm-World)
 can authorize the proposed disposable TSW fixture

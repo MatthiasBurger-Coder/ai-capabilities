@@ -59,3 +59,4 @@ For REQ-1002, exact edges A1 → B1 → A1 yield that cycle and no replacement
 for T1. Sibling requirements C1 and C2 for the same ID have an empty
 intersection. Reject both requests before activation. A missing locked C2
 cannot fall back to C1 even when C1 is cached.
+Use the [activation record](../templates/activation-record.md) to qualify a selected lock.
