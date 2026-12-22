@@ -22,3 +22,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#57](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/57) | [Publish or resume one reviewed pull request](references/publication.md) |
 | [#62](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/62) | [Minimal Git context for impact review](references/delta.md) |
 | [#58](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/58) | [Merge verification and issue disposition](references/delivery-state.md) |
+| [#59](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/59) | [Release manifest and reconciliation](references/release.md) |
