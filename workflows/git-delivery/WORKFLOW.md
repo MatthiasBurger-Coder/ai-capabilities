@@ -20,3 +20,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#53](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/53) | [Binding a task to its checkout](references/task-binding.md) |
 | [#55](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/55) | [Commit evidence across merge strategies](references/commits.md) |
 | [#57](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/57) | [Publish or resume one reviewed pull request](references/publication.md) |
+| [#62](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/62) | [Minimal Git context for impact review](references/delta.md) |
