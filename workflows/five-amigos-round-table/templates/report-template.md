@@ -5,6 +5,11 @@ placeholders with actual results; do not invent participants or confirmations.
 
 ## Scope and provenance
 
+- Selection rule, reason, originating gate, owner and outstanding vetoes:
+- Round and usage caps, budget owner, cumulative charges and remaining allowance:
+- Prior finding links, equivalence checks and reopened scope:
+- Decision record, implementation revision, verification and later regressions:
+
 - Original requirement and source:
 - Vision source/revision and actual project profile:
 - Invoking transition ID, discipline, source state and guard to resolve:

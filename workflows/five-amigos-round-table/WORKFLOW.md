@@ -2,10 +2,8 @@
 
 ## Trigger and boundary
 
-Run when the [lifecycle workflow](../ai-assisted-software-lifecycle/WORKFLOW.md)
-and target project policy select a multi-perspective review for material scope,
-user-workflow, architecture or acceptance uncertainty. A bounded change may use
-selected perspectives instead. No review automatically starts implementation.
+Run when [lifecycle review selection](../ai-assisted-software-lifecycle/WORKFLOW.md#review-selection)
+and target project policy select this review. Return findings to the originating gate.
 
 Use the [shared transition model](../ai-assisted-software-lifecycle/references/transition-model.md).
 Questions are derived from the vision, actual project profile and the guard for

@@ -101,8 +101,7 @@ unsupported numeric confidence score.
   Use a short intake, implementation if requested and targeted verification;
   record why broader design/review phases do not apply.
 - **Cross-cutting or uncertain change:** refine requirements, examine design and
-  dependencies and select the relevant roles. Use the full Five Amigos round
-  table when business meaning, daily work and technical acceptance need alignment.
+  dependencies and apply the [review selection](#review-selection).
 - **Consequential action:** prepare design, evidence and recovery options; check
   existing authority before acting on production, data, costs or external state.
   A high-impact task can still contain autonomous, reversible preparation work.
@@ -110,6 +109,30 @@ unsupported numeric confidence score.
 These are routing descriptions, not universal permission levels. The project
 policy and actual session authorization determine allowed actions. Scale the
 record to the task; do not turn a wording correction into a full release audit.
+
+## Review selection
+
+For each scoped question apply the following rules in order under local policy.
+Record the matched ID, reason, evidence, candidate and originating gate in its
+existing record. Check R1 on every entry. Apply R2 to existing disputes before
+classifying a new question. A task may have several distinct decisions.
+
+| ID / source and event | Guard and evidence | Authority and action | Result, target and next route |
+| --- | --- | --- | --- |
+| R1 Intake or return → question received | Which mandatory gates, outstanding vetoes, permissions and facts apply under the consumer profile? | Gate owner binds required checks and preserves objections | Missing facts → refinement or diagnosis. Missing authority → owner. Veto blocks approval throughout. Otherwise continue with eligible analysis |
+| R2 Local dispute → reconciliation spent or systemic failure recurs | Do the record and history identify an unresolved material question? | Refer to responsible owner. Where authorized expand only that question to Five Amigos, adding requirements and user impact to existing incident findings | Scoped recommendation → R6. No expansion allowed → owner decision with blocks retained |
+| R3 Incident → diagnosis received | Do causal evidence and risk assessment cover the repair scope? | On confirmation route once to the local resolution gate for independent solution review | Local agreement or block → R6. Inconclusive or invalidated cause → diagnosis. Missing risk evidence → risk owner |
+| R4 New question → impact assessed | Material architecture, migration, cross-project contract, changed user journey or unresolved product/release acceptance, regardless of size? | Where permitted coordinator selects Five Amigos directly for the question | Findings → R6. If prohibited refer material question to owner under local policy |
+| R5 Bounded question → requirements, plan, fix, refactor, test or completion review due | Do applicable local findings already cover this decision? | Gate owner cites equivalent findings or invokes required local Three Amigos for gaps | Reused or new findings → R6. Missing mandatory contributor → hold for gate owner |
+| R6 Findings → scoped `review.completed` or resolution supplied | Does the same candidate satisfy local evidence, independence and veto rules? | Return evidence to the originating gate for its own decision | Record approval only on actual owner decision. Otherwise pending, blocked or reopened → R1 on new evidence |
+
+Before any model call the budget owner binds finite round and token or cost
+limits. Apply the tighter local cap, reserve within remaining allowance and
+carry cumulative usage and retries across escalation and return. Another
+round needs new evidence or a changed proposal. If exhausted, stop calls,
+retain objections and route the open question to the owner. Never infer
+approval from a stop. Follow the [profile walkthroughs](references/review-profiles.md)
+for reuse and evidence mapping.
 
 ## Roles and method selection
 
