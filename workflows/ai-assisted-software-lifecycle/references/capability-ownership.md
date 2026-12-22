@@ -92,7 +92,7 @@ operator's consent, target identity, consumer revision, permitted operations
 and recovery scope before use. The proposal is an isolated checkout with a
 private cache, synthetic data and disposable activation state, separate from
 the working tree, WSL delivery, live hosts and the [#15 pilot](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/15).
-No fixture operation is currently approved.
+At CAP-02 no fixture operation had been approved.
 
 | Scope requested | Operations and recovery evidence |
 | --- | --- |
@@ -102,9 +102,10 @@ No fixture operation is currently approved.
 The fixture operator would snapshot the baseline before mutation, apply the
 recovery transition after each destructive case, retain sanitized evidence
 and dispose of the isolated state after verified recovery. No production
-writes, real spend or pilot changes are in scope. Both runs are **NOT_RUN**
-and both qualifications **BLOCKED** pending consent. Qualify before #15
-without requiring that pilot to start.
+writes, real spend or pilot changes are in scope. At intake both runs were
+**NOT_RUN** and both qualifications **BLOCKED** pending consent. The subsequent
+[activation](../templates/activation-record.md) and [control](../templates/control-record.md)
+records establish the results before the [separate pilot](../templates/pilot-record.md).
 
 ### Migration order
 

@@ -77,3 +77,42 @@ for recurrence with competing explanations. Reuse this checkpoint in
 [#48](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/48).
 Proceed to isolated second-consumer comparison. Keep live adoption on hold
 for the TSW owner pending real operator evidence and separate consent.
+
+## Compatibility matrix
+
+For TST-1601 record each consumer's independent authorization, source revision,
+local constraints, exact lock and observed recovery. Apply TST-1602 to the
+requested pin even when a prior version is cached. Under TST-1603 name only
+the two exercised projects. If the second consumer is FA, for example,
+leave CG unqualified. A missing run blocks the joint decision.
+
+### Executed comparison for Epic 6
+
+The operator authorized the TSW pilot separately from the earlier fixture
+and authorized a second isolated Cognitive Gateway checkout. Both used the
+[same complete test lock and rollback lock](activation-record.md#tsw-fixture-record)
+with digest prefixes `563bd735` and `5bbf0fd0`. Both ran the resolver and
+decision adapter against checked-out consumer sources without a gateway
+connection. Neither permission covers deployed services.
+
+| Consumer and environment | Local profile and observed decision | Offline and recovery evidence in operator archive |
+| --- | --- | --- |
+| [TSW 057ec923](https://github.com/MatthiasBurger-Coder/Tiny-Swarm-World/tree/057ec923cf07f9596328a1d49c470fde2977f3f3), enrolled native Linux | Four required contributions. W1 returned refinement and inconclusive diagnosis. Fixture allowed a private marker and removed it. Live write stayed blocked | `15-cache.txt`, `15-on.txt`, `15-after.txt`, `15-policy.txt`, `15-restored.txt` |
+| [CG 5b798d54](https://github.com/MatthiasBurger-Coder/Cognitive-Gateway/tree/5b798d5493e20a005d237d3bee12b34604540397), Windows | Three perspectives and claim ledger. C1 simulated a missing catalog mapping with stale pin and schema mismatch as alternatives. Missing trace and independent test led to refinement and inconclusive diagnosis. Read-only profile refused the same marker. All 37 local skill IDs and catalog bytes remained unchanged | `16-cache.txt`, `16-on.txt`, `16-after.txt`, `16-catalog.txt`, `16-policy.txt`, `16-restored.txt` |
+
+Each checkout rejected a request with only the older set cached. Removing
+or altering the selected review artifact also stopped activation and left
+the old set readable. Both observed only the old generation after interrupted
+activation, reproduced the cold result from the warm cache, and verified the
+original generation after explicit rollback. The CG verification planner
+reported unavailable in the disposable clone. Direct Python checks supplied
+the observations. The private marker policies were fixture-specific overrides.
+
+**Decision.** Accept isolated offline compatibility for this subset on these
+two revisions. Both consumer owners retain deployment and acceptance rights.
+No live service, independent human review, Windows restart or cost saving
+is qualified. The disposable checkouts were removed. The operator retains
+`CAP-06-evidence-724abd7.zip` with the adapter sources, lock files, input
+bytes, recorded outputs and checksums. Archive SHA-256 is
+`6e240e929c43ded334a95c4983350e288e653f15d2a4657c1e1f2db413c9e481`.
+Use this matrix with the W1 checkpoint for the linked downstream assessments.

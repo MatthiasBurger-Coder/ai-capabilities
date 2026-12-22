@@ -35,6 +35,8 @@ When adopting or changing a shared capability, follow the
 before replacing a local entry point or applying a profile.
 Use a [versioned capability contract](templates/capability-contract.md)
 when selecting a shared definition or handing work between projects.
+For a rollout decision, compare the [consumer pilot and compatibility records](templates/pilot-record.md)
+at the same lock before extending qualification to another project.
 
 An unresolved policy field is not permission. Continue independent authorized
 work and clarify only fields that affect the next material decision/action.
