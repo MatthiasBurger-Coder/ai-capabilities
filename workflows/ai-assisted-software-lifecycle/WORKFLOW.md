@@ -322,3 +322,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | Source | Decision or evidence |
 | --- | --- |
 | [#19](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/19) | [Lifecycle coverage and feedback](references/lifecycle-map.md) |
+| [#20](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/20) | [Work classification before review](references/intake.md) |
