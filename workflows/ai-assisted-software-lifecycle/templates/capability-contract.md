@@ -3,6 +3,8 @@
 Complete the header for discovery. Resolve the selected dependencies before
 opening the body. Bind one invocation to one scoped transition. A caller
 retains its native record and links this mapping from the consumer profile.
+Use the [catalog and lock records](../references/capability-catalog.md)
+to bind this contract to immutable artifacts.
 
 ## Discovery header 1.0
 
