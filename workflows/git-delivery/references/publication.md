@@ -11,6 +11,6 @@ Authorized finish → locate [binding](task-binding.md) and [reservation](reserv
 | PR observed → gate result | Exact head, current base, required approvals, CI, applicable Sonar, local [verification](../../ai-assisted-software-lifecycle/references/verification-scope.md) and veto status acceptable? | Failed or unknown → hold with check owner. Changed SHA invalidates previous head qualification. Preserve all resources |
 | Eligible → merge requested | Method allowed, current head still exact, merge authority confirmed? | Request approved method without deletion. Queue or auto-merge request stays pending. Disabled automation → retain PR for authorized manual merge |
 
-On each return report last confirmed state, PR, changed resources, outstanding gate, next owner and retained references. Preserve [checkpoint limits](../../ai-assisted-software-lifecycle/references/retry.md). If PR P already names pushed H, resume at P. H2 requires fresh checks. Do not infer completion or request cleanup.
+On each return update the [operator handoff](../operator-handoff.md). Preserve [checkpoint limits](../../ai-assisted-software-lifecycle/references/retry.md). If PR P already names pushed H, resume at P. H2 requires fresh checks. Do not infer completion or request cleanup.
 
 Acceptance references · TC-TECH-5601 · TC-GOV-5602 · TC-GOV-5603

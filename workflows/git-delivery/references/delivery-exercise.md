@@ -30,7 +30,10 @@ Both profiles observed the following.
 
 “PR1 is integrated into develop. Issue 42 remains open. Release and reconciliation are pending. Keep the branch and worktree. The release owner checks PR2 next. No repeat push is needed.”
 
-This is a simulated status example. Real operator comprehension is unverified at the time of this record.
+The operator reported that this simulated message lacked information.
+The [revised handoff](../operator-handoff.md#worked-example-after-integration)
+adds user impact, evidence, approval scope and the exact recovery step.
+The revised wording has not been independently validated.
 
 The operator archive `Plan-17-evidence-c4c46dd.zip` contains source fixtures and logs. SHA-256 `5f845f9382a26923dada7e955dd6deb5894cf4b0a93b561fcf39466231efee65`. Follow PR1–PR5 in `exercise63-TSW.txt` and `repeat63-CG.txt`, plus `recovery63-TSW.txt` and `recovery63-CG.txt` for independent probes. The successful scripts recorded 2,962 ms and 35,800 ms respectively before final directory disposal. The first CG attempt left an open SQLite handle after Git checks. Explicit connection closure resolved the problem on repeat. All temporary checkouts, databases and remotes were removed. Failed-attempt cost and token usage are unavailable. Do not compare platform efficiency from these timings.
 

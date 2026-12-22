@@ -27,7 +27,7 @@ Resolve [#17](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/17)
 | [#27](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/27) | Accountability | [Retry checkpoints and stop conditions](../../ai-assisted-software-lifecycle/references/retry.md) | Definition or walkthrough only |
 | [#28](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/28) | Learning | [Optional exchange of verified lessons](../../ai-assisted-software-lifecycle/references/learning.md) | Definition or walkthrough only |
 | [#29](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/29) | Economics | [Comparable outcome measurements](../../ai-assisted-software-lifecycle/references/efficiency.md) | Definition or walkthrough only |
-| [#30](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/30) | Delivery | Downstream validation, open at this revision | #30 owner to assess W1 and C1 |
+| [#30](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/30) | Delivery | [Consumer outcomes](../../ai-assisted-software-lifecycle/references/consumer-outcomes.md) | Isolated W1 and C1 evidence, live comparison pending |
 
 ## Case revisions for validation
 

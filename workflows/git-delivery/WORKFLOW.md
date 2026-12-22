@@ -6,6 +6,9 @@ Apply the [shared transition model](../ai-assisted-software-lifecycle/references
 
 The developer owns the task branch, the integration owner resolves competing changes, reviewers judge the candidate and the release owner controls publication. Only an authorized issue owner changes disposition. Retain local restrictions and separate grants for each effect.
 
+At each confirmed effect or stop, update the [operator handoff](operator-handoff.md)
+from that checkpoint. Reuse it when the task resumes.
+
 ## Decision references
 
 Use the applicable entries for the scoped transition. Worked examples are design evidence unless an execution record is identified.

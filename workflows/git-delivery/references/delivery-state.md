@@ -13,6 +13,6 @@ On a [finish checkpoint](publication.md), the integrator reads the hosting servi
 | Verified → authorized close request | Issue owner matches exact bound task, acceptance and close grant | Read state first, close if eligible and open, verify CLOSED remotely. Repeat returns prior closure. Never update parent or siblings |
 | Pending closure → denied or uncertain effect | Re-read authoritative issue and grant | Retain refs and checkpoint, resume missing step only. Premature closure goes to owner for authorized reopening or correction |
 
-Example P1 enters queue, merges to develop D and waits. P2 publishes M, P3 reconciles D2. Once all three are verified and the issue is covered, two close requests produce one transition. Missing project fields are reported separately. Use the authorized issue record when sufficient, otherwise hold the required field for its owner. Operator summary includes last confirmed SHA, PR, outstanding release or approval, retained resources and resumption owner.
+Example P1 enters queue, merges to develop D and waits. P2 publishes M, P3 reconciles D2. Once all three are verified and the issue is covered, two close requests produce one transition. Missing project fields are reported separately. Use the authorized issue record when sufficient, otherwise hold the required field for its owner. Update the [operator handoff](../operator-handoff.md).
 
 Acceptance references · TC-GOV-5701 · TC-GOV-5702 · TC-GOV-5703

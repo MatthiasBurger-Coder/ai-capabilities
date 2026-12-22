@@ -13,6 +13,6 @@ Before every step recheck canonical repository and remote, owner generation, app
 | Deregistered → remove local branch | Confirm no other registration, tip H and preserved integration | Request safe merged-branch deletion under exclusive ownership. Verify local ref absent. Squash ancestry refusal → retain for manual review |
 | Interrupted → resume | Read back remote, path, registry and local ref before effects | Record completed steps and perform only remaining safe steps. Report changed state to owner with retained locations |
 
-Independent probes: a server-deleted merged branch skips the remote operation after proof. A new ignored file blocks removal. An unclaimed registration appears in a report with last observed tip and owner gap, never in automatic deletion. Only complete verified absence releases the cleanup reservation.
+A server-deleted merged branch skips the remote operation after proof. A new ignored file blocks removal. An unclaimed registration appears in the [operator handoff](../operator-handoff.md) with last observed tip and owner gap. Orphan detection is report-only. Only complete verified absence releases the cleanup reservation.
 
 Acceptance references · TC-GOV-6001 · TC-GOV-6002 · TC-GOV-6003
