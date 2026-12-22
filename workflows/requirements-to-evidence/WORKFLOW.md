@@ -256,3 +256,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#44](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/44) | [Issue fields and embedded records](references/issue-dictionary.md) |
 | [#35](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/35) | [Quality findings before readiness](references/quality.md) |
 | [#36](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/36) | [Semantic comparison and canonical links](references/equivalence.md) |
+| [#39](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/39) | [Acceptance examples and decision oracles](references/example-mapping.md) |
