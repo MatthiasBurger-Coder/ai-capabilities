@@ -260,3 +260,4 @@ Use the applicable entries for the scoped transition. Worked examples are design
 | [#37](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/37) | [Priority decisions from assessed scope](references/prioritization.md) |
 | [#38](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/38) | [Mapping requirements to delivery slices](references/slices.md) |
 | [#40](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/40) | [Bidirectional trace and evidence pointers](references/trace-links.md) |
+| [#45](https://github.com/MatthiasBurger-Coder/ai-capabilities/issues/45) | [English issue master and form examples](references/issue-master.md) |
