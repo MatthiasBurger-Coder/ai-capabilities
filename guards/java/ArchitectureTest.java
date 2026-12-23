@@ -2,6 +2,7 @@ package example;
 
 import com.tngtech.archunit.core.domain.JavaClasses;
 import com.tngtech.archunit.core.importer.ClassFileImporter;
+import com.tngtech.archunit.core.importer.ImportOption;
 import org.junit.jupiter.api.Test;
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
 
@@ -9,7 +10,9 @@ class ArchitectureTest {
     // Bind these package patterns and production classpath to the module.
     static final String ROOT = "example", DOMAIN = "..domain..",
         PORT = "..port..", APP = "..application..", ADAPTER = "..adapter..";
-    final JavaClasses classes = new ClassFileImporter().importPackages(ROOT);
+    final JavaClasses classes = new ClassFileImporter()
+        .withImportOption(new ImportOption.DoNotIncludeTests())
+        .importPackages(ROOT);
 
     @Test void domainPurity() {
         noClasses().that().resideInAPackage(DOMAIN).should().dependOnClassesThat()
