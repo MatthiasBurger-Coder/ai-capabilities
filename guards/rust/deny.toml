@@ -1,0 +1,10 @@
+# Generate licenses.allow from security.licenses in the verified manifest.
+[licenses]
+allow = ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC"]
+
+[bans]
+multiple-versions = "deny"
+wildcards = "deny"
+
+[advisories]
+yanked = "deny"
