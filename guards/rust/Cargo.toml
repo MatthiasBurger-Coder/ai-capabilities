@@ -1,0 +1,5 @@
+# Merge at workspace root. Each member inherits with [lints] workspace = true.
+[workspace.lints.clippy]
+print_stdout = "deny"
+unwrap_used = "deny"
+cognitive_complexity = "deny"

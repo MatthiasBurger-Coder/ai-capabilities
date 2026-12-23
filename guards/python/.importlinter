@@ -1,0 +1,37 @@
+[importlinter]
+root_package = example
+include_external_packages = True
+
+[importlinter:contract:domain]
+name = ARCH-01
+type = forbidden
+source_modules =
+    example.domain
+forbidden_modules =
+    example.application
+    example.port
+    example.adapter
+    pathlib
+    socket
+allow_indirect_imports = True
+
+[importlinter:contract:direction]
+name = ARCH-02
+type = forbidden
+source_modules =
+    example.application
+    example.port
+forbidden_modules =
+    example.adapter
+allow_indirect_imports = True
+
+[importlinter:contract:libraries]
+name = DEP-02
+type = forbidden
+source_modules =
+    example.domain
+    example.port
+    example.application
+forbidden_modules =
+    requests
+allow_indirect_imports = True

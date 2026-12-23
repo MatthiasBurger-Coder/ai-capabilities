@@ -1,0 +1,41 @@
+{
+  "paths": {
+    "domain": "src/domain",
+    "port": "src/port",
+    "application": "src/application",
+    "adapter": "src/adapter"
+  },
+  "forbidden": [
+    {
+      "from": [
+        "domain"
+      ],
+      "to": [
+        "port",
+        "application",
+        "adapter",
+        "std::fs",
+        "std::net",
+        "std::io"
+      ],
+      "rule": "ARCH-01"
+    },
+    {
+      "from": [
+        "port",
+        "application"
+      ],
+      "to": [
+        "adapter"
+      ],
+      "rule": "ARCH-02"
+    },
+    {
+      "outside": "adapter",
+      "to": [
+        "external-runtime"
+      ],
+      "rule": "DEP-02"
+    }
+  ]
+}

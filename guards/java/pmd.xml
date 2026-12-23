@@ -1,0 +1,4 @@
+<ruleset name="PCG" xmlns="http://pmd.sourceforge.net/ruleset/2.0.0">
+  <description>CODE-02</description>
+  <rule ref="category/java/errorprone.xml/EmptyCatchBlock"/>
+</ruleset>

@@ -1,0 +1,8 @@
+[lint]
+select = ["C901", "PLR0912", "T201", "E722", "S110"]
+
+[lint.mccabe]
+max-complexity = 10
+
+[lint.pylint]
+max-branches = 10
