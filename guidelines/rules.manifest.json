@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "approval": "approved",
+  "limits": {
+    "maxPortMethods": 5,
+    "maxComplexity": 10,
+    "metric": {
+      "java": "cyclomatic",
+      "rust": "cognitive",
+      "python": "cyclomatic",
+      "node": "cyclomatic"
+    }
+  },
+  "security": {
+    "licenses": [
+      "MIT",
+      "Apache-2.0",
+      "BSD-2-Clause",
+      "BSD-3-Clause",
+      "ISC"
+    ],
+    "maxAgeHours": 24,
+    "unknown": "INCOMPLETE",
+    "remediationOwner": "package owner",
+    "severity": {
+      "CRITICAL": [
+        "ERROR",
+        24
+      ],
+      "HIGH": [
+        "ERROR",
+        168
+      ],
+      "MEDIUM": [
+        "WARN",
+        720
+      ],
+      "LOW": [
+        "WARN",
+        2160
+      ]
+    }
+  },
+  "rules": [
+    {
+      "id": "ARCH-01",
+      "intent": "Keep domain pure",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Domain uses application, port, adapter or platform I/O",
+      "control": "Pure domain value",
+      "checks": {
+        "java": {
+          "adapter": "java.ARCH-01",
+          "tool": "ArchUnit",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.ARCH-01",
+          "tool": "imports",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.ARCH-01",
+          "tool": "import-linter",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.ARCH-01",
+          "tool": "dependency-cruiser",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "ARCH-02",
+      "intent": "Enforce inward dependencies",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Port depends on adapter or application calls adapter",
+      "control": "Application calls port",
+      "checks": {
+        "java": {
+          "adapter": "java.ARCH-02",
+          "tool": "ArchUnit",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.ARCH-02",
+          "tool": "imports",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.ARCH-02",
+          "tool": "import-linter",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.ARCH-02",
+          "tool": "dependency-cruiser",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "SOLID-01",
+      "intent": "Review interface segregation",
+      "severity": "WARN",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Port exceeds method limit",
+      "control": "Port at limit",
+      "checks": {
+        "java": {
+          "adapter": "java.SOLID-01",
+          "tool": "JavaParser",
+          "expected": "PASS+WARN"
+        },
+        "rust": {
+          "adapter": "rust.SOLID-01",
+          "tool": "syn",
+          "expected": "PASS+WARN"
+        },
+        "python": {
+          "adapter": "python.SOLID-01",
+          "tool": "ast",
+          "expected": "PASS+WARN"
+        },
+        "node": {
+          "adapter": "node.SOLID-01",
+          "tool": "typescript",
+          "expected": "PASS+WARN"
+        }
+      }
+    },
+    {
+      "id": "CODE-01",
+      "intent": "Bound function complexity",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Function exceeds complexity limit",
+      "control": "Function at limit",
+      "checks": {
+        "java": {
+          "adapter": "java.CODE-01",
+          "tool": "Checkstyle",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.CODE-01",
+          "tool": "Clippy",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.CODE-01",
+          "tool": "Ruff",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.CODE-01",
+          "tool": "ESLint",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "CODE-02",
+      "intent": "Preserve failures",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Empty catch, Rust unwrap or Python bare or silently ignored exception",
+      "control": "Propagate with context",
+      "checks": {
+        "java": {
+          "adapter": "java.CODE-02",
+          "tool": "PMD",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.CODE-02",
+          "tool": "Clippy",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.CODE-02",
+          "tool": "Ruff",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.CODE-02",
+          "tool": "ESLint",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "CODE-03",
+      "intent": "Reject suppression directives",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Active directive in scope",
+      "control": "Directive inside a string",
+      "checks": {
+        "java": {
+          "adapter": "java.CODE-03",
+          "tool": "suppress",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.CODE-03",
+          "tool": "suppress",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.CODE-03",
+          "tool": "suppress",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.CODE-03",
+          "tool": "suppress",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "OBS-01",
+      "intent": "Route output through the logging port",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Direct standard output or console",
+      "control": "Call logging port",
+      "checks": {
+        "java": {
+          "adapter": "java.OBS-01",
+          "tool": "ArchUnit",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.OBS-01",
+          "tool": "Clippy",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.OBS-01",
+          "tool": "Ruff",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.OBS-01",
+          "tool": "ESLint",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "DEP-01",
+      "intent": "Centralize versions and licenses",
+      "severity": "ERROR",
+      "owner": "security",
+      "applicability": "each scoped module",
+      "failure": "Unmanaged or conflicting version or prohibited license",
+      "control": "Managed version with allowed license",
+      "checks": {
+        "java": {
+          "adapter": "java.DEP-01",
+          "tool": "JVM-inventory",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.DEP-01",
+          "tool": "cargo-deny",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.DEP-01",
+          "tool": "Python-inventory",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.DEP-01",
+          "tool": "pnpm-inventory",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "DEP-02",
+      "intent": "Isolate external runtime libraries",
+      "severity": "ERROR",
+      "owner": "architecture",
+      "applicability": "each scoped module",
+      "failure": "Third-party use outside adapters",
+      "control": "Third-party use inside adapter",
+      "checks": {
+        "java": {
+          "adapter": "java.DEP-02",
+          "tool": "ArchUnit",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.DEP-02",
+          "tool": "imports",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.DEP-02",
+          "tool": "import-linter",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.DEP-02",
+          "tool": "dependency-cruiser",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "SEC-01",
+      "intent": "Prevent secret exposure",
+      "severity": "ERROR",
+      "owner": "security",
+      "applicability": "each scoped module",
+      "failure": "Secret detector match",
+      "control": "Synthetic non-match",
+      "checks": {
+        "java": {
+          "adapter": "java.SEC-01",
+          "tool": "Gitleaks",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.SEC-01",
+          "tool": "Gitleaks",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.SEC-01",
+          "tool": "Gitleaks",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.SEC-01",
+          "tool": "Gitleaks",
+          "expected": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "SEC-02",
+      "intent": "Assess resolved dependencies",
+      "severity": "ERROR",
+      "owner": "security",
+      "applicability": "each scoped module",
+      "failure": "Blocking advisory",
+      "control": "No affected versions",
+      "checks": {
+        "java": {
+          "adapter": "java.SEC-02",
+          "tool": "Trivy",
+          "expected": "FAIL"
+        },
+        "rust": {
+          "adapter": "rust.SEC-02",
+          "tool": "Trivy+cargo-audit",
+          "expected": "FAIL"
+        },
+        "python": {
+          "adapter": "python.SEC-02",
+          "tool": "Trivy+pip-audit",
+          "expected": "FAIL"
+        },
+        "node": {
+          "adapter": "node.SEC-02",
+          "tool": "Trivy+pnpm-audit",
+          "expected": "FAIL"
+        }
+      }
+    }
+  ]
+}
