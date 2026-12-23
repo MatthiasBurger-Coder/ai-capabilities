@@ -1,0 +1,36 @@
+name: Principal coding guard
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          path: candidate
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          repository: MatthiasBurger-Coder/ai-capabilities
+          ref: REPLACE_WITH_ASSET_SHA
+          path: assets
+          persist-credentials: false
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          repository: OWNER/HOST
+          ref: REPLACE_WITH_BINDING_SHA
+          path: trusted
+          persist-credentials: false
+      - name: Verify and evaluate
+        env:
+          PCG_HEAD: ${{ github.event.pull_request.head.sha }}
+          PCG_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          test -n "$PCG_BASE" && test -n "$PCG_HEAD"
+          export PCG_ROOT="$PWD/assets" PCG_BIN="$PWD/trusted/bin" PCG_TARGET="$PWD/candidate"
+          sh trusted/bin/activate-guard
+          make -f "$PCG_ROOT/ci/Makefile.guard" guard

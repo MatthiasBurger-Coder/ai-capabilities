@@ -1,0 +1,8 @@
+name: PR architecture
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  architecture:
+    uses: OWNER/HOST/.github/workflows/guard.yml@REPLACE_WITH_WORKFLOW_SHA

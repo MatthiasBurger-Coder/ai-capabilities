@@ -1,0 +1,5 @@
+# Include from the consumer Makefile after verified activation.
+.PHONY: guard
+guard:
+	@test -n "$(PCG_ROOT)" && test -n "$(PCG_BIN)" || exit 1
+	@PATH="$(PCG_BIN):$$PATH" sh "$(PCG_ROOT)/guards/run-guard.sh" --report-json

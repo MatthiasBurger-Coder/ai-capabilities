@@ -410,3 +410,37 @@ This repository contains workflow definitions and templates only. Product code,
 actual product documentation, tests, renderers, CI and deployments belong to the
 project adopting the process. Verification steps describe what that project
 must establish; they are not executable tools supplied by this repository.
+
+## Principal coding guard
+
+Use the [skill](skills/principal-coding-guard/SKILL.md) and [policy](guidelines/CODING_GUIDELINE.md)
+with a reviewed consumer implementation of the [binding](guards/contract.md).
+The files under ci are adoption examples. This repository hosts no callable
+workflow. Follow the [pilot record](ci/pilot.md) for acceptance.
+
+1. Prepare Git, POSIX sh, Make, the selected [architecture](guards/architecture.md)
+   and [security](guards/security.md) tools and an approved resolver. Pin the
+   full asset commit and blob digests, including dotfiles, in its release lock.
+   In a clean checkout select ac.pcg through existing discovery and map
+   .agents/skills/principal-coding-guard to the verified skill directory.
+2. Run the trusted consumer activation hook to verify the complete selection
+   before executing any asset. Export absolute PCG_ROOT and PCG_BIN pointing
+   to verified assets and trusted consumer commands. Set PCG_TARGET, PCG_HEAD
+   and PCG_BASE from the verified checkout and trusted event. Include
+   [Makefile.guard](ci/Makefile.guard) via `include $(PCG_ROOT)/ci/Makefile.guard`
+   in the consumer Makefile and run `make guard`. Preserve the runner report
+   and exit separately because Make translates recipe failures.
+3. Deploy [workflow_call](ci/github-workflow-guard.yml) directly under
+   .github/workflows/guard.yml in the approved host. Replace all placeholders
+   with the reviewed repository and full asset and binding SHAs. Pin the
+   resulting workflow commit separately in the [PR caller](ci/pr-caller.yml).
+   Keep the policy, activation hook and tools outside candidate control.
+   Pass no secrets and execute no PR scripts with trusted privileges.
+4. Verify the required workflow identity and check on the exact PR head
+   through [local delivery](workflows/git-delivery/WORKFLOW.md). Test caller
+   removal, substitution and skipped jobs against existing enforcement.
+   Keep stronger checks. Never infer merge permission from READY.
+5. For updates stage a new lock, tools and workflow pins separately. Recheck
+   hashes, offline reuse and fixtures before atomic promotion. Reject a bad
+   selection and retain the prior verified set. Roll back by reselecting its
+   complete lock and matching caller pins, then verify again. Never follow main.
