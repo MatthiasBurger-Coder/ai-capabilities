@@ -21,7 +21,7 @@ record the gap. No writes, repairs, restarts or production replay in diagnosis.
 | 2 Scoped → collection requested | Which code/history, runtime/log and configuration/dependency observations cover the scope? | Collectors independently capture cards per relevant source. Coordinator merges duplicates and retains contradictions | Evidence register → 3. Record partial, unavailable and excluded sources with reasons |
 | 3 Evidence available → synthesis | Which mechanisms predict different observations? | Hypothesis analyst records predictions, supporting IDs, refutation criteria and discriminating checks for each mechanism | Normally three to five mechanisms. With documented gaps permit two. Fewer → 5 unless a prior rival was refuted and round two can test the remaining causal gap |
 | 4 Candidates ready → countertest | Can a separate verifier challenge each active mechanism without seeing rankings? | Increment verification round. Independent verifier receives neutral cards and IDs, records each test as executed with observation or blocked with missing proof | Full confirmation → 5. Otherwise return through 2 and 3 only for a named, safely resolvable gap within allowance. Stop by round two → 5 |
-| 5 Investigation ended → report due | Are links valid and all scoped effects explained? | Report author traces the timeline and causal edges. Coordinator validates coverage, redaction and disposition | Return confirmed evidence for [R3](../WORKFLOW.md#review-selection) or inconclusive gaps to the evidence owner. End the run |
+| 5 Investigation ended → report due | Are links valid and all scoped effects explained? | Report author traces the timeline and causal edges. Coordinator validates coverage, redaction and disposition | Apply the [stop gate](#stop-gate--loop-breaker) and report the next owner. End the run |
 
 Confirmation requires positive evidence for each ordered causal link at the
 actual revision and environment, an executed independent falsification attempt
@@ -30,6 +30,36 @@ Repeated role passes by one agent cannot establish independence. Partial proof,
 unresolved contradictions or unavailable countertests leave the overall result
 `inconclusive` and causal repair blocked. Retain proven subpaths separately.
 A tighter local round or usage limit stops collection earlier.
+
+## Stop-Gate & Loop-Breaker
+
+At every RCA depth, the coordinator records each blocker in the report
+alongside its evidence IDs and assigns exactly one class. Split independent
+causes into separate entries. If the cause is unresolved, record the missing
+proof as the blocker and keep the causal finding inconclusive.
+
+| Observed blocker | Evidence and class | Owner and route |
+| --- | --- | --- |
+| The worktree is dirty or the evidence hash is stale | Revision or workspace comparison shows `REVISION_DRIFT` | Revision owner reconciles the candidate and refreshes evidence. No code-fix loop |
+| A required host or release artifact is absent | Identify the missing approval, pin, recovery task, session binding or other required proof as `MISSING_LIVE_ARTIFACT` | Artifact owner supplies the prerequisite for recheck. No code-fix loop |
+| Implementation violates the agreed behavior | Causal evidence meets the confirmation standard for `CODE_DEFECT` | Only after the repeat check and prerequisite clearance, return to [R3](../WORKFLOW.md#review-selection) for review |
+
+When a gate returns `BLOCKED` because a required prerequisite is absent,
+record `VERIFIED_GUARD` as the gate observation. Classify the underlying
+blocker separately. The guard worked as intended and the gated action stays blocked.
+
+Before routing, compare each signature (gate or failing operation, unmet
+condition and affected resource) with the immediately preceding RCA run for
+the same incident and scope. Retain the run IDs, signatures and comparison
+outside the closed schema. Exclude timestamps, run IDs and changing hashes
+from signatures. Verification rounds within a run do not count as runs.
+
+A match in two consecutive runs overrides every repair route, including a
+confirmed defect. Halt autonomous fixing for that scope and hand the operator
+a numbered checklist of missing host and release artifacts in dependency
+order. For each item give the owner, acquisition step and evidence needed
+to recheck it. If none are missing, say so and request operator review of
+the repeated failure. Await operator disposition before resuming.
 
 ## Schema and report migration
 
@@ -61,6 +91,16 @@ any mismatch. Local resolution owns changes and proof that a regression check
 fails on the original cause and passes after repair under equivalent conditions.
 
 ## Worked handoffs
+
+**Repeated release hold.** In runs D1 and D2 for the same release, the
+activation gate returns `BLOCKED` for a missing session binding. Both reports
+record `VERIFIED_GUARD` and the same `MISSING_LIVE_ARTIFACT` signature
+`activation / missing binding / recovery session`. D2 stops autonomous
+fixing and returns this checklist for a host where binding requires a pin.
+
+1. Release owner supplies the approved release pin and its revision record.
+2. Host operator binds the recovery session to that pin and supplies the
+   binding record for the activation gate recheck.
 
 **REQ-1301 and REQ-1303.** Synthetic trace I7/C7 shows a valid lock requesting
 B2 (E-log-1), a stale alias pointing to B1 (E-cfg-1) and rejection of the
