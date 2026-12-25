@@ -12,7 +12,7 @@ At a [triage decision](defect-risk.md) or contradictory observation, the inciden
 | RCA-3 material or unresolved fault | Does the scope require multiple evidence sources? | Execute [five-phase diagnosis](diagnosis.md) within its existing cap. Return its confirmed or inconclusive result |
 | RCA-4 systemic escalation | Repeated failures cross boundaries or challenge design? | Refer only the unresolved design question to [R2](../WORKFLOW.md#review-selection). Return recommendation to original gate |
 
-Every shortcut still needs the diagnostic confirmation standard. An identical pinned alias failure with fresh evidence E-test-1/2 and the independent comparison in [I7](diagnosis.md#worked-handoffs) can reuse that confirmed path. Send confirmed evidence back for risk reassessment and R3 local resolution. An inconclusive exit blocks repair.
+Every shortcut still needs the diagnostic confirmation standard. An identical pinned alias failure with fresh evidence E-test-1/2 and the independent comparison in [I7](diagnosis.md#worked-handoffs) can reuse that confirmed path. Apply the [RCA stop gate](diagnosis.md#stop-gate--loop-breaker) at every exit before routing to R3. An inconclusive exit blocks repair.
 
 Pass [W1](../templates/pilot-record.md#w1-observation-and-decision) unchanged from triage to RCA-3 when risk warrants it. The recorded budget stop holds until authorized resumption. If two repairs across installation paths later fail, use RCA-4 to examine the shared autostart assumption without resetting counters.
 
